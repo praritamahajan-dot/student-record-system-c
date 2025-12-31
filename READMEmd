@@ -1,0 +1,30 @@
+# Student Record Management System in C
+
+A simple console-based Student Record Management System developed using the C programming language.  
+This project demonstrates the use of structures and file handling to perform CRUD operations.
+
+## Features
+- Add new student records
+- Display all student records
+- Search student by roll number
+- Update existing student details
+- Delete student records
+- Data stored permanently using binary files
+
+## Technologies Used
+- C Programming Language
+- File Handling (Binary Files)
+- Structures
+
+## How to Run
+1. Compile the program:
+   gcc student_record_system.c -o student
+2. Run the executable:
+   ./student
+
+## Note
+- Data is stored in `students.dat` file which is created automatically at runtime.
+- No external libraries are required.
+
+## Author
+Prarita Mahajan
